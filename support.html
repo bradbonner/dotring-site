@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Dotring</title>
+  <meta name="description" content="Help, frequently asked questions, and bug reporting for Dotring on iPhone and iPad.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="2" width="9" height="9" rx="2.5" fill="#DF5A49"></rect>
+          <rect x="13" y="2" width="9" height="9" rx="2.5" fill="#3B6FD8"></rect>
+          <rect x="2" y="13" width="9" height="9" rx="2.5" fill="#E3A638"></rect>
+          <rect x="13" y="13" width="9" height="9" rx="2.5" fill="#3B9B72"></rect>
+        </svg>
+        <span>Dotring</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="./support.html" aria-current="page">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-header">
+      <h1>Support</h1>
+      <p class="meta">Quick answers, tips, and how to report a bug or request a feature.</p>
+    </div>
+
+    <section class="card">
+      <h2>Report a Bug or Request a Feature</h2>
+      <p>
+        Found an issue or have an idea to make Dotring better? Open an issue on GitHub and it will be reviewed there.
+      </p>
+      <div class="actions">
+        <a class="button button-primary" href="https://github.com/bradbonner/dotring-site/issues/new">Open a New Issue</a>
+        <a class="button" href="https://github.com/bradbonner/dotring-site/issues">Browse Existing Issues</a>
+      </div>
+      <p class="note" style="margin-top: 0.9rem;">
+        When reporting a bug, it helps to include your device model, iOS version, difficulty and mode (Practice or Daily), and steps to reproduce the issue. Please do not include sensitive personal information in public GitHub issues.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How the Clues Work</h2>
+      <p>
+        After each guess, Dotring evaluates every row and every column independently using Mastermind-style scoring:
+      </p>
+      <ul class="clue-legend">
+        <li class="clue-item">
+          <span class="pip pip-exact" aria-hidden="true"></span>
+          <span><strong>Filled dot:</strong> Correct color in the exact spot.</span>
+        </li>
+        <li class="clue-item">
+          <span class="pip pip-misplaced" aria-hidden="true"></span>
+          <span><strong>Hollow ring:</strong> Correct color in the wrong spot.</span>
+        </li>
+        <li class="clue-item">
+          <span class="pip pip-empty" aria-hidden="true"></span>
+          <span><strong>Faint dot:</strong> Not present in that row or column.</span>
+        </li>
+      </ul>
+      <p class="note" style="margin-top: 0.9rem;">
+        Row clues appear to the right of each row; column clues appear below each column. Clue pips are grouped by match type and do not correspond to specific positions inside the line.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <p><strong>How do I lock a tile?</strong><br>
+        Long-press any placed tile on the board to lock or unlock it. Locked tiles stay in place when you clear your draft or move to the next turn.
+      </p>
+
+      <p><strong>How do I review a previous guess?</strong><br>
+        Tap any card in the history strip below the board (or open the full history sheet) to inspect that guess and its clues, or copy it back into your current draft.
+      </p>
+
+      <p><strong>What difficulties are included?</strong><br>
+        Dotring includes five difficulties: <strong>Starter</strong> (2&times;2, 3 colors, 6 attempts), <strong>Easy</strong> (3&times;3, 3 colors, 8 attempts), <strong>Standard</strong> (3&times;3, 4 colors, 8 attempts), <strong>Hard</strong> (3&times;3, 5 colors, 8 attempts), and <strong>Expert</strong> (4&times;4, 5 colors, 10 attempts).
+      </p>
+
+      <p><strong>When does the Daily puzzle reset?</strong><br>
+        The Daily puzzle is generated locally from your device&rsquo;s current date and selected difficulty, so a new puzzle becomes available at midnight local time with no internet connection required.
+      </p>
+
+      <p><strong>How do I turn on Colorblind Symbols or change appearance?</strong><br>
+        Open the Stats &amp; Settings sheet to toggle <strong>Colorblind Symbols</strong> or switch Appearance between System, Light, and Dark. Colorblind Symbols also turn on automatically when system <em>Differentiate Without Color</em> is enabled in iOS Accessibility settings.
+      </p>
+
+      <p><strong>How do I reset my stats and preferences?</strong><br>
+        Because Dotring stores all data locally on your device, deleting and reinstalling the app clears all saved statistics, streaks, completed dailies, and preferences.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Dotring</span>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://github.com/bradbonner/dotring-site/issues">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

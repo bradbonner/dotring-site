@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dotring — 2D Color-Grid Logic Puzzle for iPhone &amp; iPad</title>
+  <meta name="description" content="Dotring is a minimalist 2D Mastermind-style color-grid logic puzzle for iPhone and iPad. Plays completely offline with no ads, accounts, or data collection.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="2" width="9" height="9" rx="2.5" fill="#DF5A49"></rect>
+          <rect x="13" y="2" width="9" height="9" rx="2.5" fill="#3B6FD8"></rect>
+          <rect x="2" y="13" width="9" height="9" rx="2.5" fill="#E3A638"></rect>
+          <rect x="13" y="13" width="9" height="9" rx="2.5" fill="#3B9B72"></rect>
+        </svg>
+        <span>Dotring</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">iPhone &amp; iPad &middot; Offline Logic Puzzle</span>
+        <h1>Dotring</h1>
+        <p class="lead">
+          A minimalist 2D Mastermind-style color-grid logic puzzle. Deduce the hidden grid using independent row and column clues after every guess.
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="./support.html">Support &amp; FAQ</a>
+          <a class="button" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+
+      <div class="motif-card" aria-hidden="true">
+        <svg width="156" height="156" viewBox="0 0 156 156" role="presentation">
+          <!-- Row 1 -->
+          <rect x="6" y="6" width="36" height="36" rx="9" fill="#DF5A49"></rect>
+          <rect x="48" y="6" width="36" height="36" rx="9" fill="#3B6FD8"></rect>
+          <rect x="90" y="6" width="36" height="36" rx="9" fill="#E3A638"></rect>
+          <!-- Row 1 clues -->
+          <circle cx="137" cy="18" r="4" fill="currentColor"></circle>
+          <circle cx="148" cy="18" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <circle cx="137" cy="30" r="3.5" fill="currentColor" opacity="0.2"></circle>
+
+          <!-- Row 2 -->
+          <rect x="6" y="48" width="36" height="36" rx="9" fill="#3B9B72"></rect>
+          <rect x="48" y="48" width="36" height="36" rx="9" fill="#8B5FBF"></rect>
+          <rect x="90" y="48" width="36" height="36" rx="9" fill="#DF5A49"></rect>
+          <!-- Row 2 clues -->
+          <circle cx="137" cy="60" r="4" fill="currentColor"></circle>
+          <circle cx="148" cy="60" r="4" fill="currentColor"></circle>
+          <circle cx="137" cy="72" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+
+          <!-- Row 3 -->
+          <rect x="6" y="90" width="36" height="36" rx="9" fill="#E3A638"></rect>
+          <rect x="48" y="90" width="36" height="36" rx="9" fill="#3B9B72"></rect>
+          <rect x="90" y="90" width="36" height="36" rx="9" fill="#3B6FD8"></rect>
+          <!-- Row 3 clues -->
+          <circle cx="137" cy="102" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <circle cx="148" cy="102" r="3.5" fill="currentColor" opacity="0.2"></circle>
+          <circle cx="137" cy="114" r="3.5" fill="currentColor" opacity="0.2"></circle>
+
+          <!-- Column 1 clues -->
+          <circle cx="18" cy="138" r="4" fill="currentColor"></circle>
+          <circle cx="30" cy="138" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <circle cx="24" cy="148" r="3.5" fill="currentColor" opacity="0.2"></circle>
+
+          <!-- Column 2 clues -->
+          <circle cx="60" cy="138" r="4" fill="currentColor"></circle>
+          <circle cx="72" cy="138" r="4" fill="currentColor"></circle>
+          <circle cx="66" cy="148" r="3.5" fill="currentColor" opacity="0.2"></circle>
+
+          <!-- Column 3 clues -->
+          <circle cx="102" cy="138" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <circle cx="114" cy="138" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <circle cx="108" cy="148" r="3.5" fill="currentColor" opacity="0.2"></circle>
+        </svg>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Row &amp; Column Clues</h2>
+      <p>
+        Each submitted guess is scored independently across every row (clues on the right) and every column (clues underneath):
+      </p>
+      <ul class="clue-legend">
+        <li class="clue-item">
+          <span class="pip pip-exact" aria-hidden="true"></span>
+          <span><strong>Filled dot:</strong> Correct color in the exact spot.</span>
+        </li>
+        <li class="clue-item">
+          <span class="pip pip-misplaced" aria-hidden="true"></span>
+          <span><strong>Hollow ring:</strong> Correct color in the wrong spot.</span>
+        </li>
+        <li class="clue-item">
+          <span class="pip pip-empty" aria-hidden="true"></span>
+          <span><strong>Faint dot:</strong> Not present in that row or column.</span>
+        </li>
+      </ul>
+    </section>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>Five Difficulties &amp; Two Modes</h2>
+        <p>
+          Play <strong>Practice</strong> for endless random puzzles or <strong>Daily</strong> for a deterministic puzzle generated locally each day per difficulty.
+        </p>
+        <div class="badge-row">
+          <span class="badge">Starter 2&times;2</span>
+          <span class="badge">Easy 3&times;3</span>
+          <span class="badge">Standard 3&times;3</span>
+          <span class="badge">Hard 3&times;3</span>
+          <span class="badge">Expert 4&times;4</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Thoughtful &amp; Accessible</h2>
+        <p>
+          Lock solved tiles with a long-press, inspect previous guesses in the history strip, and share spoiler-free results.
+        </p>
+        <div class="badge-row">
+          <span class="badge">Colorblind Symbols</span>
+          <span class="badge">VoiceOver</span>
+          <span class="badge">Dynamic Type</span>
+          <span class="badge">Light &amp; Dark Mode</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="summary-callout">
+      <strong>100% Offline &amp; Private</strong>
+      <p>
+        Dotring has no ads, no accounts, no analytics, and no tracking. Your game progress, statistics, and preferences stay strictly on your device. Read the full <a href="./privacy.html">Privacy Policy</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Dotring</span>
+      <div class="footer-links">
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="https://github.com/bradbonner/dotring-site/issues">GitHub Issues</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
