@@ -1,6 +1,6 @@
 # dotring-site
 
-Static GitHub Pages website for **Dotring**, including the Privacy Policy and Support pages required for App Store Connect.
+Static GitHub Pages website for **DotRing**, including the Privacy Policy and Support pages required for App Store Connect.
 
 ## Live URLs
 
@@ -10,10 +10,10 @@ Static GitHub Pages website for **Dotring**, including the Privacy Policy and Su
 
 ## Files
 
-- `index.html` — Landing page overview for Dotring
-- `privacy.html` — Privacy Policy (zero data collection, local `UserDefaults` storage, Apple StoreKit for optional Dotring Pro purchases/restores)
-- `support.html` — FAQ, clue guide, Dotring Pro / Restore Purchases guide, and bug/feature reporting via GitHub Issues
-- `styles.css` — Responsive light/dark stylesheet matching Dotring's palette
+- `index.html` — Landing page overview for DotRing
+- `privacy.html` — Privacy Policy (zero data collection, local `UserDefaults` storage, Apple StoreKit for optional DotRing Pro purchases/restores)
+- `support.html` — FAQ, clue guide, DotRing Pro / Restore Purchases guide, and bug/feature reporting via GitHub Issues
+- `styles.css` — Responsive light/dark stylesheet matching DotRing's palette
 - `.nojekyll` — Disables Jekyll processing on GitHub Pages
 
 ## Local Preview
