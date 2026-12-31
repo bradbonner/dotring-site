@@ -11,8 +11,8 @@ Static GitHub Pages website for **Dotring**, including the Privacy Policy and Su
 ## Files
 
 - `index.html` — Landing page overview for Dotring
-- `privacy.html` — Privacy Policy (zero data collection, local `UserDefaults` storage only)
-- `support.html` — FAQ, clue guide, and bug/feature reporting via GitHub Issues
+- `privacy.html` — Privacy Policy (zero data collection, local `UserDefaults` storage, Apple StoreKit for optional Dotring Pro purchases/restores)
+- `support.html` — FAQ, clue guide, Dotring Pro / Restore Purchases guide, and bug/feature reporting via GitHub Issues
 - `styles.css` — Responsive light/dark stylesheet matching Dotring's palette
 - `.nojekyll` — Disables Jekyll processing on GitHub Pages
 
